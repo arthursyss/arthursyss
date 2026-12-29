@@ -10,15 +10,6 @@
 
 <br>
 
-```text
-╔══════════════════════════════════════════════════╗
-║  🌐  Network Analyst by day                       ║
-║  💻  Developer by hobby                           ║
-║  🎮  Gamer at heart                               ║
-║  🐈  Cats rule everything around me               ║
-╚══════════════════════════════════════════════════╝
-```
-
 <div align="center">
 
 I work as a **Network Analyst**, dealing with networks, infrastructure and everything that keeps the packets flowing.
