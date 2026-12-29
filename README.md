@@ -24,7 +24,7 @@ I have a deep passion for **games, tech and cats** (not necessarily in that orde
 
 <div align="center">
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31hhvgdv63x3ccqt2otdswox5kdi&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false)](https://github.com/kittinan/spotify-github-profile)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31hhvgdv63x3ccqt2otdswox5kdi&cover_image=true&theme=spotify-embed&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false&mode=dark)](https://spotify-github-profile.kittinanx.com/api/view?uid=31hhvgdv63x3ccqt2otdswox5kdi&redirect=true)
 
 </div>
 
