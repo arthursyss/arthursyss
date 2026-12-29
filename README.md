@@ -31,7 +31,7 @@ I have a deep passion for **games, tech and cats** (not necessarily in that orde
 <br>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=arthursyss&color=FFFFFF&style=for-the-badge&label=visitors" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=arthursyss&labelColor=0D1117&color=0D1117&style=for-the-badge&label=visitors" alt="profile views" />
 </div>
 
 <div align="center">
